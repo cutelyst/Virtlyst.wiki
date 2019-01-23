@@ -4,7 +4,7 @@
 
 * Make sure Docker is installed  
 * Clone the repo: `git clone https://github.com/cutelyst/Virtlyst.git virtlyst`
-* Build the image and name it: `cd virtlyst; docker -t virtlyst build .`
+* Build the image and name it: `cd virtlyst; docker build -t virtlyst .`
 * Once the build is done you'll have a image called *virtlyst*
 * To be able to access the host's libvirt and the web panel some stuff has to be mapped:
 
